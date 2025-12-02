@@ -1,5 +1,5 @@
 # Exporting logged data as CSV
-### Here is how you can export all price data from a single session as a CSV file and make a graph out of it
+<b>Here is how you can export all price data from a single session as a CSV file and make a graph out of it</b>
 
 <br>
 <b>(CSV Exporting)</b> <br>
